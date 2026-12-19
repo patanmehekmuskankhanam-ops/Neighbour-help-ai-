@@ -1,0 +1,6 @@
+{
+  "name": "NeighbourHelp AI",
+  "description": "AI-powered neighborhood platform connecting nearby people who need help with skilled local helpers and free skill exchange.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
